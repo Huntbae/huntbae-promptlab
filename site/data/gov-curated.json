@@ -1,8 +1,8 @@
 {
- "verified_at": "2026-11-23",
+ "verified_at": "2026-11-30",
  "meta": {
   "title": "정부지원사업 큐레이션 (창업·R&D·정책자금·바우처·인증·수출·인력·소상공인·AI)",
-  "verified_at": "2026-11-23",
+  "verified_at": "2026-11-30",
   "timezone": "KST",
   "scope": "전국 단위·반복 시행·고가치 사업 중심. 2026 공고 실적과 2027 정부 예산안(국회 심사 중) 반영.",
   "agency_naming_note": "2025년 정부조직 개편 반영: 산업통상자원부→산업통상부(일부 2026 초 공고는 구 명칭), 환경부→기후에너지환경부, 예산 업무는 기획예산처.",
@@ -27,12 +27,12 @@
    "agency": "중소벤처기업부",
    "operator": "창업 운영기관(2차부터 200곳으로 확대)",
    "target": "예비창업자 중심(일반·기술/로컬 트랙). 2차부터 7년 이내 재창업자까지 확대",
-   "support": "선발자 활동자금 200만원·멘토링 → 지역 오디션 통과 시 최대 2,000만원 → 대국민 경연 시 최대 1억원 후속자금",
-   "schedule": "2026: 1차 5/15 마감(6.3만명 지원), 2차 7월 초 개시(1만명). 1차 로컬트랙 전국예선 11/17~20(8개 권역, 600명 → 파이널 오디션 100명, 최종 우승 상금 1억원, 파이널 일자 미확인). 2027: 2만명·단계별 상한 3,000만원",
+   "support": "선발자 활동자금 200만원·멘토링 → 지역 오디션 통과(파이널 진출) 시 사업화 자금 최대 1억원·선배 창업가 1:1 멘토링·민간투자 연계 → 파이널 경연으로 최종 우승자 선발(우승 상금 규모 미확인)",
+   "schedule": "2026: 1차 5/15 마감(6.3만명 지원), 2차 7월 초 개시(1만명 선발, 9.28만명 신청). 1차 로컬트랙 전국예선 11/17~20(8개 권역, 600명 → 파이널 100명). 1차 일반·기술트랙 권역별 오디션 11/30~12/2(5개 권역 창조경제혁신센터: 서울 11/30~12/1, 대구 12/1, 경기·대전·광주 12/2, 200명 비공개 IR → 파이널 100명, 결과 12/7 주간 발표 예정, 파이널 일자 미확인). 2027: 2만명·단계별 상한 3,000만원",
    "status2026": "2026년 1·2차 진행 / 2027 정부안 4,411억(국회 심사중)",
    "url": "https://www.k-startup.go.kr",
    "source": "https://www.newsis.com/view/NISX20260522_0003640304",
-   "verified_at": "2026-11-23",
+   "verified_at": "2026-11-30",
    "tags": [
     "예비창업",
     "오디션형",
@@ -44,7 +44,9 @@
     "https://www.news1.kr/industry/sb-founded/6274912",
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://ajunews.com/view/20261115150100232",
-    "https://www.korea.kr/news/policyNewsView.do?newsId=148975774"
+    "https://www.korea.kr/news/policyNewsView.do?newsId=148975774",
+    "https://www.mt.co.kr/index.php/future/2026/11/29/2026112910461359934",
+    "https://www.ajunews.com/view/20261129110305301"
    ]
   },
   {
@@ -152,22 +154,23 @@
    "target": "만 39세 이하, 창업 3년 이내 대표자",
    "support": "총사업비 70% 이내, 기본과정 최대 1억원·심화(딥테크·글로벌) 최대 2억원 + 공간·교육·코칭",
    "schedule": "2026(16기): 1/30~2/13 접수, 950명(기본 650·심화 300)",
-   "status2026": "2026년 공고 마감 / 2027 유지 전망(보도) — 정부안 '청년창업패키지'(300억, 200개사)에 포함, 예결위 500억 증액 추진·예결위 전체회의(11/30) 의결 시 확정",
+   "status2026": "2026년 공고 마감 / 2027 유지 전망(보도) — 정부안 '청년창업패키지'(300억)에 포함, 중진공이 200억 추가 증액(목표 500억) 요청 중. 예결위 조정소위 11/27 종료 후 소소위 협의, 국회 의결 전 미확정",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
-   "verified_at": "2026-11-23",
+   "source": "https://supple.kr/news/cmwvopseiuxiqkwp8ewa8yle3",
+   "verified_at": "2026-11-30",
    "tags": [
     "청년",
     "입주형",
     "2027쟁점"
    ],
-   "note": "정부는 9월 예산안에서 청창사 사업비 0원·재도전성공학교(595억) 전환 방침을 냈으나, 이데일리(11/22) 보도에 따르면 예결위 예산소위(11/20)가 감액 안건에서 제외하고 소소위에서 증액 논의 예정. 중기부는 '청년창업패키지' 명칭으로 정부안에 편성됐다고 설명(창업 3년 이내·대표 39세 이하 기술기반 기업, 사업화자금·교육·창업시설). 2027 선발 인원·지원 한도·운영기관은 미확인. 최종 규모는 국회 의결(법정시한 12/2) 후 확정.",
+   "note": "정부는 9월 예산안에서 청창사 사업비 0원·재도전성공학교(595억) 전환 방침을 냈으나, 이데일리(11/22) 보도에 따르면 예결위 예산소위(11/20)가 감액 안건에서 제외하고 소소위에서 증액 논의. 중기부는 '청년창업패키지' 명칭으로 정부안에 편성됐다고 설명(창업 3년 이내·대표 39세 이하 기술기반 기업). 박재호 중진공 이사장(11/25 간담회): '300억원은 살려놨고 200억원 추가' 위해 예결위원장·여야 간사에 요청, 목표 500억, 재도전성공학교와 연계 방안 추진. 2027 선발 인원·지원 한도는 미확인. 최종 규모는 국회 의결(법정시한 12/2) 후 확정.",
    "sources": [
     "https://www.etoday.co.kr/news/view/2551669",
     "https://ibtomato.com/ExternalView.aspx?no=19765&type=1",
     "https://www.venturesquare.net/1117981/",
     "https://www.namdonews.com/news/articleView.html?idxno=929225",
-    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344"
+    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
+    "https://supple.kr/news/cmwvopseiuxiqkwp8ewa8yle3"
    ]
   },
   {
@@ -206,17 +209,18 @@
    "status2026": "2027 정부안 595억(국회 심사중)",
    "url": "https://www.mss.go.kr",
    "source": "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
-   "verified_at": "2026-11-23",
+   "verified_at": "2026-11-30",
    "tags": [
     "재도전",
     "2027신설"
    ],
-   "note": "세부 자격·지원금은 미발표(null). 2026.11.22 청창사 유지 방향 보도 — 재도전성공학교와의 병행·재원 조정 여부는 미확인.",
+   "note": "세부 자격·지원금은 미발표(null). 청창사 유지 방향 보도(11/22)에 이어 중진공 이사장이 청창사-재도전성공학교 연계 방안 추진을 언급(11/25). 병행 구조·재원 조정 여부는 미확인.",
    "sources": [
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://ibtomato.com/ExternalView.aspx?no=19765&type=1",
     "https://m.korea.kr/news/policyNewsView.do?newsId=148971047",
-    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344"
+    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
+    "https://supple.kr/news/cmwvopseiuxiqkwp8ewa8yle3"
    ]
   },
   {
@@ -2139,23 +2143,25 @@
    "operator": "스마트제조혁신추진단·주관기관",
    "target": "제조 중소기업",
    "support": "2027 통합공고 기준: 정부일반형 428개 내외 회당 최대 2억(2회 합산 2.5억), 제조AI특화 500개 내외 AI공장 구축 최대 2억·데이터 수집·검증 최대 5천만(정부 50~70%), 자율형공장 30개 내외 총 6억(50%), 대중소 상생형 일반형 230개 1.2억(정부 30%)·AX선도모델 63개 최대 12억(정부 40%), 제조로봇 도입 191개 최대 2.5억·자동화공정 127개 최대 9,500만(50%)",
-   "schedule": "2027분 통합공고 '26.10.30(중기부 공고 제2026-620호). 정부일반형·제조AI특화·자율형: 11월 공고 → '27.1월까지 접수, 1~3월 선정. 제조로봇·자동화공정: 12월 공고 → '27.1월 접수. 클라우드 종합솔루션: 12월 공고 → '27.1~2월. 대중소 상생형 일반형: '27.4월 공고(AX선도모델은 11월/4월로 보도 엇갈림·미확인)",
-   "status2026": "2026년 진행 / 2027 통합공고 발표(10/30), 세부 공고 11~12월 / 2027 정부안 4,682억",
+   "schedule": "2027분 통합공고 '26.10.30(중기부 공고 제2026-620호). 2027 스마트공장 구축지원사업 참여기업 통합 모집공고 11/23: 정부일반형·제조AI특화·자율형공장·상생형 AX선도모델 4개 사업, 접수 12/7~'27.1/6(스마트공장 사업관리시스템), 선정 일정 미확인. 제조로봇·자동화공정·클라우드 종합솔루션: 12월 공고 예정. 대중소 상생형 일반형: '27.4월 공고",
+   "status2026": "2026년 진행 / 2027 참여기업 모집 공고(11/23, 2,696억·1,021개사, 접수 12/7~1/6) / 2027 정부안 4,682억",
    "url": "https://www.smart-factory.kr",
-   "source": "https://www.industrynews.co.kr/news/articleView.html?idxno=88779",
-   "verified_at": "2026-11-16",
+   "source": "https://www.asiae.co.kr/article/2026112221570061388",
+   "verified_at": "2026-11-30",
    "tags": [
     "스마트공장",
     "제조AI"
    ],
-   "note": "2026 예산 4,036억. 과제 수·일정은 2027 예산 확정에 따라 변동 가능(공고문 명시). 신청은 스마트공장 사업관리시스템(R&D는 IRIS).",
+   "note": "2026 예산 4,036억. 11/23 모집공고: 사업별 최대 2억~12억(디지털·AI 수준별 차등), 피지컬AI 전용 지원분야 신설, 상생형 AX선도모델 대기업 19곳 참여, AAS 국가표준 기반 제조데이터 축적 지원, 사후점검 3년→5년, K푸드·뷰티·의료·방산 집중지원. 유형별 기업 수·정부 지원비율은 기사로 미확인(공고문 확인 필요). 과제 수·일정은 2027 예산 확정에 따라 변동 가능. 신청은 스마트공장 사업관리시스템(R&D는 IRIS).",
    "sources": [
     "https://www.koreabizreview.com/articles/kbr-legacy-7739",
     "https://aboda.kr/?p=30964",
     "https://www.news1.kr/industry/sb-founded/6274912",
     "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127589",
     "https://www.industrynews.co.kr/news/articleView.html?idxno=88779",
-    "https://www.dataeconomy.co.kr/news/articleView.html?idxno=43761"
+    "https://www.dataeconomy.co.kr/news/articleView.html?idxno=43761",
+    "https://www.asiae.co.kr/article/2026112221570061388",
+    "https://supple.kr/news/cmwswoxu5019rkwp8p7hufs4b"
    ]
   },
   {
@@ -2430,11 +2436,12 @@
   {
    "month": "11월",
    "items": [
-    "국회 예결위 심사(2026: 부별심사 11/9~12, 예산소위 11/16~·감액심사 11/20, 소소위 증액 논의 11/23주, 예결위 전체회의 의결 목표 11/30)",
+    "국회 예결위 심사(2026: 부별심사 11/9~12, 예산조정소위 11/16~27·기금사업 135개 보류 → 소소위, 예결위 심사 기한 11/30)",
     "차년도 혁신바우처 공고(전년 11/12 사례, 2027분 미게시·11~12월 예상)",
-    "2027 스마트공장 세부공고(정부일반형·제조AI특화·자율형, '27.1월까지 접수)",
+    "2027 스마트공장 구축지원사업 참여기업 통합 모집공고(11/23, 2,696억·1,021개사, 접수 12/7~'27.1/6)",
     "2027 초기·도약 패키지 신규 주관기관 모집 마감(11/23)",
-    "모두의 창업 1차 로컬트랙 전국예선(11/17~20, 600명 → 파이널 100명)"
+    "모두의 창업 1차 로컬트랙 전국예선(11/17~20, 600명 → 파이널 100명)",
+    "모두의 창업 1차 일반·기술트랙 권역별 오디션 시작(11/30~12/2, 200명 → 파이널 100명)"
    ],
    "basis": [
     "https://www.kbmaeil.com/article/20261108500005",
@@ -2443,13 +2450,18 @@
     "https://www.dataeconomy.co.kr/news/articleView.html?idxno=43761",
     "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127641",
     "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
-    "https://www.korea.kr/news/policyNewsView.do?newsId=148975774"
+    "https://www.korea.kr/news/policyNewsView.do?newsId=148975774",
+    "https://www.asiae.co.kr/article/2026112221570061388",
+    "https://www.etoday.co.kr/news/view/2654323",
+    "https://www.mt.co.kr/index.php/future/2026/11/29/2026112910461359934"
    ]
   },
   {
    "month": "12월",
    "items": [
-    "예산안 국회 처리(법정시한 12/2)",
+    "예산안 국회 처리(법정시한 12/2, 본회의 12/2 14시 예정·불발 시 12/3 추가 소집 가능)",
+    "모두의 창업 1차 일반·기술트랙 권역별 오디션(~12/2: 대구 12/1, 경기·대전·광주 12/2), 파이널 진출자 발표(12/7 주간 예정)",
+    "2027 스마트공장 구축지원사업 접수(12/7~'27.1/6, 스마트공장 사업관리시스템)",
     "수출지원사업 통합공고(전년 12/10)·수출바우처 1차(12/17~)",
     "창업지원사업 통합공고(전년 12/19, 제2025-648호)",
     "중기부·산업부 R&D 통합공고(전년 12/23)·정책자금 융자계획(12/21 발표)",
@@ -2466,13 +2478,16 @@
     "https://www.venturesquare.net/1029613",
     "https://grant-documents.thevc.kr/286163_2026%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%B0%BD%EC%B6%9C%EC%9E%A5%EB%A0%A4%EA%B8%88+%EB%B0%8F+%EA%B3%A0%EC%9A%A9%EC%95%88%EC%A0%95%EC%9E%A5%EB%A0%A4%EA%B8%88+%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
     "https://www.industrynews.co.kr/news/articleView.html?idxno=88779",
-    "https://www.khan.co.kr/article/202611151859001/"
+    "https://www.khan.co.kr/article/202611151859001/",
+    "https://www.fnnews.com/news/202611291140227400",
+    "https://www.mt.co.kr/index.php/future/2026/11/29/2026112910461359934",
+    "https://www.asiae.co.kr/article/2026112221570061388"
    ]
   }
  ],
  "outlook2027": [
   {
-   "text": "2027 정부 총지출 820.9조원(+12.8%) 예산안이 9/1 국무회의 의결 → 국회 심사 중. 10개 상임위가 11/17까지 예비심사를 마치며 약 24.8조 순증 의결(과방위 1조3,692억 순증 등), 산자위(산업부·중기부)는 11/13 의결 무산 후 11/17 기준 미의결. 예결위 예산소위 11/16~ 감액 심사(11/20), 소소위 증액 논의(11/23주), 예결위 전체회의 11/30 목표, 본회의 법정시한 12/2. 상임위 증액은 예결위 심사·정부 동의를 거쳐야 확정. 아래 수치는 모두 정부안이며 국회에서 변동 가능.",
+   "text": "2027 정부 총지출 820.9조원(+12.8%) 예산안이 9/1 국무회의 의결 → 국회 심사 중. 상임위 예비심사에서 약 24.8조 순증 의결(상임위·예결위 순증 요구 합계 71.9조). 예결위 예산안조정소위는 11/27 12일간 심사를 마쳤으나 미래대응기금(162.3조) 관련 135개 사업 의결을 보류, 남은 쟁점은 소소위로 넘어감. 예결위 심사 기한 11/30(미의결 시 12/1 정부안 본회의 자동부의). 본회의는 12/2 오후 2시(법정시한) 예정, 협상 불발 시 12/3 추가 소집 가능. 국민의힘은 27조+ 감액·11.5조 증액, 민주당은 총액 유지 입장. 11/30 현재 미확정 — 아래 수치는 모두 정부안이며 국회에서 변동 가능.",
    "source": "https://www.mt.co.kr/tech/2026/09/01/2026090113230327407",
    "sources": [
     "https://www.mt.co.kr/tech/2026/09/01/2026090113230327407",
@@ -2482,7 +2497,10 @@
     "https://www.news1.kr/politics/assembly/6357230",
     "https://sateconomy.co.kr/news/view/1065576144166495",
     "https://www.segye.com/newsView/20261113510513",
-    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344"
+    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
+    "https://www.etoday.co.kr/news/view/2654323",
+    "https://www.fnnews.com/news/202611291140227400",
+    "https://www.fnnews.com/news/202611291303195847"
    ]
   },
   {
@@ -2786,6 +2804,14 @@
   "https://www.news1.kr/politics/assembly/6357230",
   "https://sateconomy.co.kr/news/view/1065576144166495",
   "https://www.segye.com/newsView/20261113510513",
-  "https://www.korea.kr/news/policyNewsView.do?newsId=148975774"
+  "https://www.korea.kr/news/policyNewsView.do?newsId=148975774",
+  "https://www.mt.co.kr/index.php/future/2026/11/29/2026112910461359934",
+  "https://www.ajunews.com/view/20261129110305301",
+  "https://supple.kr/news/cmwvopseiuxiqkwp8ewa8yle3",
+  "https://www.asiae.co.kr/article/2026112221570061388",
+  "https://supple.kr/news/cmwswoxu5019rkwp8p7hufs4b",
+  "https://www.etoday.co.kr/news/view/2654323",
+  "https://www.fnnews.com/news/202611291140227400",
+  "https://www.fnnews.com/news/202611291303195847"
  ]
 }
