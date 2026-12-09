@@ -106,6 +106,13 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--mute);text-align:center}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:700;font-size:13px;opacity:0;transition:.2s;pointer-events:none;z-index:50}
 .toast.on{opacity:1;transform:translateX(-50%)}
 </style>
+<!-- 방문 통계(Google 애널리틱스 4). www.huntbae.com 안에 끼워져 열릴 때는 Sites 쪽에서 세므로 여기서는 세지 않는다.
+     본인 방문 제외: 이 주소 뒤에 ?notrack=1 을 붙여 한 번 열면 그 브라우저는 집계에서 빠진다(?notrack=0 으로 해제). -->
+<script>
+(function(){var ID='G-SJ1MP73C9G';try{if(window.self!==window.top)return;var K='hb_notrack',q=location.search;if(/[?&]notrack=1/.test(q))localStorage.setItem(K,'1');if(/[?&]notrack=0/.test(q))localStorage.removeItem(K);if(localStorage.getItem(K)==='1')return;}catch(e){return;}
+var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);
+window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag('js',new Date());gtag('config',ID);})();
+</script>
 </head>
 <body>
 
