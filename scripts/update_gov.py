@@ -105,11 +105,28 @@ def bizinfo_api(key):
         })
     return out
 
+BIZINFO_HOSTS = ["https://www.bizinfo.go.kr", "https://bizinfo.go.kr"]
+
 def bizinfo_scrape(max_pages=200):
+    """반환: (items, partial_error). 중간 페이지에서 실패하면 그때까지 모은 결과와 오류 문구를 돌려준다."""
     out, seen = [], set()
-    base = "https://www.bizinfo.go.kr/sii/siia/selectSIIA200View.do"
+    base = None
     for p in range(1, max_pages + 1):
-        h = get(f"{base}?rows=15&cpage={p}&schEndAt=N")
+        if p == 1:  # 첫 페이지는 호스트를 바꿔 가며 시도, 모두 실패하면 예외
+            errs = []
+            for host in BIZINFO_HOSTS:
+                try:
+                    h = get(f"{host}/sii/siia/selectSIIA200View.do?rows=15&cpage=1&schEndAt=N")
+                    base = f"{host}/sii/siia/selectSIIA200View.do"; break
+                except Exception as e:  # noqa
+                    errs.append(f"{host.split('//')[1]}: {e}")
+            if base is None:
+                raise RuntimeError("1쪽 실패 - " + " / ".join(errs))
+        else:
+            try:
+                h = get(f"{base}?rows=15&cpage={p}&schEndAt=N")
+            except Exception as e:  # noqa
+                return out, f"{p}쪽에서 중단: {e}"
         body = h[h.find("<tbody"):h.find("</tbody>")]
         trs = re.findall(r"<tr>([\s\S]*?)</tr>", body)
         if not trs: break
@@ -129,7 +146,7 @@ def bizinfo_scrape(max_pages=200):
             })
         if new == 0: break
         time.sleep(0.6)
-    return out
+    return out, None
 
 # ---------- K-Startup ----------
 def kstartup_scrape(max_pages=60):
@@ -213,8 +230,13 @@ def main():
     status, items = {}, []
     key = os.environ.get("BIZINFO_API_KEY", "").strip()
     try:
-        b = bizinfo_api(key) if key else bizinfo_scrape(max_pages)
+        b, partial = (bizinfo_api(key), None) if key else bizinfo_scrape(max_pages)
         status["bizinfo"] = {"ok": True, "count": len(b), "mode": "api" if key else "list"}
+        if partial:  # 중간 실패: 새로 읽은 것 + 이번에 못 읽은 기존 공고(마감 전이면 finalize에서 유지)
+            got = {x.get("id") for x in b}
+            kept = [x for x in prev.get("items", []) if x.get("src") == "bizinfo" and x.get("id") not in got]
+            b = b + kept
+            status["bizinfo"].update({"partial": True, "kept_prev": len(kept), "error": partial[:200]})
         items += b
     except Exception as e:
         status["bizinfo"] = {"ok": False, "error": str(e)[:200]}
