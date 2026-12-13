@@ -9,7 +9,7 @@
 사용: python3 scripts/update_gov.py [--max-pages N]
 """
 import json, os, re, sys, time, html, datetime as dt
-import urllib.request, urllib.parse
+import urllib.request, urllib.parse, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site", "data", "gov-live.json")
@@ -125,6 +125,10 @@ def bizinfo_scrape(max_pages=200):
         else:
             try:
                 h = get(f"{base}?rows=15&cpage={p}&schEndAt=N")
+            except urllib.error.HTTPError as e:
+                if e.code == 404:  # 2026-12 이후 기업마당은 마지막 다음 쪽을 404로 응답 = 목록 끝
+                    break
+                return out, f"{p}쪽에서 중단: {e}"
             except Exception as e:  # noqa
                 return out, f"{p}쪽에서 중단: {e}"
         body = h[h.find("<tbody"):h.find("</tbody>")]
