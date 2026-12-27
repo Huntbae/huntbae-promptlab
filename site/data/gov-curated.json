@@ -1,10 +1,10 @@
 {
- "verified_at": "2026-12-21",
+ "verified_at": "2026-12-28",
  "meta": {
   "title": "정부지원사업 큐레이션 (창업·R&D·정책자금·바우처·인증·수출·인력·소상공인·AI)",
-  "verified_at": "2026-12-21",
+  "verified_at": "2026-12-28",
   "timezone": "KST",
-  "scope": "전국 단위·반복 시행·고가치 사업 중심. 2026 공고 실적과 2027 예산(12/2 국회 확정) 반영.",
+  "scope": "전국 단위·반복 시행·고가치 사업 중심. 2026 공고 실적과 2027 예산(12/2 국회 확정), 2027 창업·R&D·수출 통합공고와 정책자금 융자계획 반영.",
   "agency_naming_note": "2025년 정부조직 개편 반영: 산업통상자원부→산업통상부(일부 2026 초 공고는 구 명칭), 환경부→기후에너지환경부, 예산 업무는 기획예산처.",
   "disclaimer": "null 값은 공식 원문으로 검증하지 못한 항목. 2027 예산은 12/2 국회 확정(총 825조). 사업별 확정액이 공개된 항목만 '확정'으로 표기했고, 나머지 '정부안' 수치는 국회에서 바뀌었을 수 있음. 신청 전 개별 공고문 확인 필수.",
   "categories": {
@@ -29,16 +29,16 @@
    "target": "예비창업자 중심(일반·기술/로컬 트랙). 2차부터 7년 이내 재창업자까지 확대",
    "support": "선발자 활동자금 200만원·멘토링 → 지역 오디션 통과(파이널 진출) 시 사업화 자금 최대 1억원·선배 창업가 1:1 멘토링·민간투자 연계 → 일반·기술트랙 결승: 우승 상금 5억원(혜택 최대 10억원), 준우승 2명 각 2억원, 3위 2명 각 1억원, 결승 진출 100명 전원 후속 사업화자금 1억원(방송 보도 기준). 로컬트랙 파이널: 대상 1억원, 최우수 4명 각 5,000만원, 우수 8명 각 2,000만원",
    "schedule": "2026: 1차 5/15 마감(6.3만명 지원), 2차 7월 초 개시(1만명 선발, 9.28만명 신청). 1차 로컬트랙 전국예선 11/17~20(600명 → 파이널 100명) → 파이널 경연 12/9~10, 12/11 코엑스 시상(13명, 대상 류지인 퍼멘티팬트리). 1차 일반·기술트랙 권역별 오디션 11/30~12/2 → 12/7 결승 진출 100명 확정 → JTBC '모두의 창업 더 파이널' 12/19 첫 방송(8부작, 매주 토 19:10). 2027: 2만명·단계별 상한 3,000만원, 2027 멘토기관 모집 공고 12/17~'27.1/14(기업마당)",
-   "status2026": "2026년 1·2차 진행(1차 로컬트랙 시상 완료, 일반·기술트랙 결승 방송 중) / 2027 4,411억 확정(12/2 국회, 연 2회·2만명), 멘토기관 모집 중(~'27.1/14)",
+   "status2026": "2026년 1·2차 진행(1차 로컬트랙 시상 완료, 일반·기술트랙 결승 방송 중) / 2027 4,411억(12/24 창업 통합공고 반영, 연 2회·2만명), 1차 모집 2~3월 예정, 멘토기관 모집 중(~'27.1/14)",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.globalhumantimes.kr/news/articleView.html?idxno=6454",
-   "verified_at": "2026-12-21",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "예비창업",
     "오디션형",
     "2027확대"
    ],
-   "note": "2027 예산 4,411억 국회 확정(2026 추경 1,550억의 약 3배). 예비창업패키지·도전!K-스타트업 등 예비창업 사업이 이 사업으로 일원화(정부안 기준, 단계별 상한 3,000만원은 공고로 확인 필요). 2026.11 2차 참가자 지원용 AI 솔루션(로폼) 해킹으로 2만28명 정보 유출(참가자 818명 이름·연락처·이메일) → 중기부 해당 업체 선정취소·참여제한 검토, 나머지 AI 공급업체 49곳 긴급 보안점검(~11/20), 서비스 중단 시 대체 도구·지원기간 1개월 연장 안내. 별도 트랙 '모두의 창업: 사회혁신 소셜벤처 리그'는 12/2 시상식으로 종료(1,788명 지원 → 최종 10팀, 최대 1.5억 사업화자금 차등). 12/7 중기부 발표: 1차 일반·기술트랙 결승 진출 100명 확정, 최종 우승 상금 5억원, 결승 이후 후속 지원 예정(세부 미확인). 12/11 로컬트랙 파이널 시상(대상 중기부 장관상·1억, 최우수 장관상·각 5천만, 우수 소진공 이사장상·각 2천만). 12/19 JTBC 결승 방송 시작(티빙·웨이브·왓챠 동시 공개). 2027 참여자 모집 공고 일정은 미발표.",
+   "note": "2027 예산 4,411억 국회 확정(2026 추경 1,550억의 약 3배). 예비창업패키지·도전!K-스타트업 등 예비창업 사업이 이 사업으로 일원화(정부안 기준, 단계별 상한 3,000만원은 공고로 확인 필요). 2026.11 2차 참가자 지원용 AI 솔루션(로폼) 해킹으로 2만28명 정보 유출(참가자 818명 이름·연락처·이메일) → 중기부 해당 업체 선정취소·참여제한 검토, 나머지 AI 공급업체 49곳 긴급 보안점검(~11/20), 서비스 중단 시 대체 도구·지원기간 1개월 연장 안내. 별도 트랙 '모두의 창업: 사회혁신 소셜벤처 리그'는 12/2 시상식으로 종료(1,788명 지원 → 최종 10팀, 최대 1.5억 사업화자금 차등). 12/7 중기부 발표: 1차 일반·기술트랙 결승 진출 100명 확정, 최종 우승 상금 5억원, 결승 이후 후속 지원 예정(세부 미확인). 12/11 로컬트랙 파이널 시상(대상 중기부 장관상·1억, 최우수 장관상·각 5천만, 우수 소진공 이사장상·각 2천만). 12/19 JTBC 결승 방송 시작(티빙·웨이브·왓챠 동시 공개). 2027 참여자 모집 공고 일정은 미발표. 2027 창업지원사업 통합공고(중기부 공고 제2026-693호, 12/24 실시)에 4,411억·연 2회·약 2만명 규모로 반영(머니투데이·KDI 12/23~24). 2027 1차 모집은 2~3월 예정(통합공고 기준 민간 정리글, 실제 공고일은 변동 가능). 2027 정책자금 융자계획(12/22)에서 모두의 창업 최종 라운드 진출자에 신속평가·금리 0.1%p 우대.",
    "sources": [
     "https://www.newsis.com/view/NISX20260522_0003640304",
     "https://www.news1.kr/industry/sb-founded/6274912",
@@ -55,7 +55,11 @@
     "https://supple.kr/news/cmxicm4m5z622cpr98dam4v1x",
     "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452799",
     "https://www.globalhumantimes.kr/news/articleView.html?idxno=6454",
-    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450"
+    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=291991",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://viva100.com/article/20261222500127"
    ]
   },
   {
@@ -67,19 +71,22 @@
    "target": "공고일 기준 사업자등록이 없는 예비창업자",
    "support": "평균 4,000만원(1단계 2,000만원 후 중간평가 상위 50% 추가). 자부담 없음",
    "schedule": "2026: 3/24 마감, 300명 내외, 협약 '26.6~'27.1",
-   "status2026": "2026년 공고 마감 / 2027 '모두의 창업'으로 편입 예정(정부안)",
+   "status2026": "2026년 공고 마감 / 2027 별도 편성 없음 — 창업 통합공고(12/24)에서 '모두의 창업'(4,411억)이 대체",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.nextunicorn.kr/insight/fc1f2d5270432869",
-   "verified_at": "2026-11-12",
+   "source": "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+   "verified_at": "2026-12-28",
    "tags": [
     "예비창업",
     "사업화자금"
    ],
-   "note": "2026 수치는 민간 정리글(메이크덱) 기반. 최대 지원액은 공시 미확인(null).",
+   "note": "2026 수치는 민간 정리글(메이크덱) 기반. 최대 지원액은 공시 미확인(null). 2027 통합공고 기준 예비창업패키지는 별도 사업으로 편성되지 않고 모두의 창업으로 옮겨감(민간 정리글 기준, 공식 '폐지' 표현은 미확인).",
    "sources": [
     "https://www.nextunicorn.kr/insight/fc1f2d5270432869",
     "https://www.news1.kr/industry/sb-founded/6274912",
-    "https://brunch.co.kr/@spark612/94"
+    "https://brunch.co.kr/@spark612/94",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://www.swp.io.kr/guide/tonghap-gonggo-2027.html",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993"
    ]
   },
   {
@@ -91,19 +98,22 @@
    "target": "창업 3년 이내 기업",
    "support": "사업화자금 평균 약 5,000만원, 최대 1억원 + 창업 프로그램",
    "schedule": "2026: 1/23 공고, 1/23~2/13 16:00 접수(통상 1월 공고)",
-   "status2026": "2026년 공고 마감 / 2027 사업 존속(신규 주관기관 모집 10/30~11/23) → 참여기업 공고 통상 1월",
+   "status2026": "2026년 공고 마감 / 2027 469.2억(창업 통합공고 12/24, 2026 559억 대비 약 16% 감소) → 참여기업 공고 1월 예정",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.venturesquare.net/announcement/1035127",
-   "verified_at": "2026-11-16",
+   "source": "https://docshunt.ai/guides/startup-integrated-notice",
+   "verified_at": "2026-12-28",
    "tags": [
     "초기창업",
     "사업화자금"
    ],
-   "note": "선정 규모·자부담 비율은 첨부 공고문 미확인(null). 2027 주관기관 모집 공고로 사업 존속은 확인, 지원 규모·개편 내용은 미확인.",
+   "note": "선정 규모·자부담 비율은 첨부 공고문 미확인(null). 2027 주관기관 모집 공고로 사업 존속은 확인, 지원 규모·개편 내용은 미확인. 2027 선정 규모 520개사(일반 400·마일스톤 120)는 주관기관 모집 공고를 요약한 민간 정리글 기준(미확인). 기업당 한도는 참여기업 공고로 확인 필요.",
    "sources": [
     "https://www.venturesquare.net/announcement/1035127",
     "https://www.nextunicorn.kr/insight/84f0a77ac6b126a3",
-    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127641"
+    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127641",
+    "https://docshunt.ai/guides/startup-integrated-notice",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://www.swp.io.kr/guide/tonghap-gonggo-2027.html"
    ]
   },
   {
@@ -115,19 +125,21 @@
    "target": "창업 3년 초과~7년 이내(신산업 10년 이내)",
    "support": "일반형 300개사 최대 2억원(평균 1.2억), 투자연계형(비수도권) 50개사 최대 2억원",
    "schedule": "2026: 일반형 1/23~2/13, 투자연계형 5월 예정",
-   "status2026": "2026년 공고 마감 / 2027 사업 존속(신규 주관기관 모집 10/30~11/23) → 참여기업 공고 통상 1월",
+   "status2026": "2026년 공고 마감 / 2027 585억(창업 통합공고 12/24, 2026 728억 대비 약 20% 감소) → 참여기업 공고 1월 예정",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.venturesquare.net/announcement/1035128",
-   "verified_at": "2026-11-16",
+   "source": "https://docshunt.ai/guides/startup-integrated-notice",
+   "verified_at": "2026-12-28",
    "tags": [
     "도약기",
     "스케일업"
    ],
-   "note": "자부담: 특별지원지역 10%~지방우대 비해당 30% 이상(일반형, 민간 정리글 기준). 2027 주관기관 모집 공고로 사업 존속 확인, 지원 규모는 미확인.",
+   "note": "자부담: 특별지원지역 10%~지방우대 비해당 30% 이상(일반형, 민간 정리글 기준). 2027 주관기관 모집 공고로 사업 존속 확인, 지원 규모는 미확인. 2027 선정 규모·한도는 미발표.",
    "sources": [
     "https://www.venturesquare.net/announcement/1035128",
     "https://www.nextunicorn.kr/insight/84f0a77ac6b126a3",
-    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127641"
+    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127641",
+    "https://docshunt.ai/guides/startup-integrated-notice",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
@@ -163,16 +175,16 @@
    "target": "만 39세 이하, 창업 3년 이내 대표자",
    "support": "총사업비 70% 이내, 기본과정 최대 1억원·심화(딥테크·글로벌) 최대 2억원 + 공간·교육·코칭",
    "schedule": "2026(16기): 1/30~2/13 접수, 950명(기본 650·심화 300)",
-   "status2026": "2026년 공고 마감 / 2027 300억 확정(12/2 국회, 정부안 0원에서 복원 — 뉴스토마토 보도). 2027 공고 통상 1월 말",
+   "status2026": "2026년 공고 마감 / 2027 300억(창업 통합공고 12/24 반영, 2026 1,025억 대비 약 71% 감소) → 2027 공고 3월 예정",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://www.beloud.com/news/150524923",
-   "verified_at": "2026-12-07",
+   "source": "https://docshunt.ai/guides/startup-integrated-notice",
+   "verified_at": "2026-12-28",
    "tags": [
     "청년",
     "입주형",
     "2027쟁점"
    ],
-   "note": "정부는 9월 예산안에서 청창사 사업비를 0원으로 두고 재도전성공학교(595억) 신설 방침을 냈으나, 국회 확정 예산에서 300억으로 되살아남(뉴스토마토 12/3). 중진공이 요청한 200억 추가 증액(목표 500억)은 반영되지 않은 것으로 보임(공식 사업별 확정액 미공개, 미확인). 2027 선발 인원·지원 한도는 미확인 — 2026(950명) 대비 축소 가능성.",
+   "note": "정부는 9월 예산안에서 청창사 사업비를 0원으로 두고 재도전성공학교(595억) 신설 방침을 냈으나, 국회 확정 예산에서 300억으로 되살아남(뉴스토마토 12/3). 중진공이 요청한 200억 추가 증액(목표 500억)은 반영되지 않은 것으로 보임(공식 사업별 확정액 미공개, 미확인). 2027 선발 인원·지원 한도는 미확인 — 2026(950명) 대비 축소 가능성. 12/24 창업 통합공고 요약표에서 사업예산·공고예산 모두 300억, 공고 예정 3월로 확인(민간 정리글 기준, 원문 대조 필요). 2027 선발 인원·지원 한도는 여전히 미확인.",
    "sources": [
     "https://www.etoday.co.kr/news/view/2551669",
     "https://ibtomato.com/ExternalView.aspx?no=19765&type=1",
@@ -181,7 +193,10 @@
     "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
     "https://supple.kr/news/cmwvopseiuxiqkwp8ewa8yle3",
     "https://www.beloud.com/news/150524923",
-    "https://www.fnnews.com/news/202612030102531700"
+    "https://www.fnnews.com/news/202612030102531700",
+    "https://docshunt.ai/guides/startup-integrated-notice",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993"
    ]
   },
   {
@@ -192,21 +207,24 @@
    "operator": "창업진흥원·주관기관",
    "target": "폐업 이력 예비재창업자 또는 7년 이내 재창업기업",
    "support": "사업화자금·실패원인분석·멘토링·투자연계. 2026 185곳, 기업당 최대 1억원",
-   "schedule": "2026: 추경 공고 4/17~5/7(본공고는 연초). 2027: 320곳·최대 1.5억원(정부안)",
-   "status2026": "2026년 공고 마감 / 2027 확대 예정(정부안 469억, 재기지원 1,398억 확정 내 포함 — 사업별 확정액 미확인)",
+   "schedule": "2026: 추경 공고 4/17~5/7(본공고는 연초). 2027: 469억, 1월 공고 예정(통합공고 기준). 320곳·최대 1.5억원은 정부안 보도",
+   "status2026": "2026년 공고 마감 / 2027 469억 확대(창업 통합공고 12/24) → 1월 공고 예정",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.etoday.co.kr/news/view/2656183",
-   "verified_at": "2026-12-07",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "재창업",
     "재도전"
    ],
-   "note": "",
+   "note": "2027 재기지원 1,398억 = 재도전성공학교 595억 + 재도전성공패키지 469억 + 재도전응원프로젝트 334억(통합공고 보도·민간 정리). 재창업 융자 1,200억(전년 대비 +200억)은 별도.",
    "sources": [
     "https://www.venturesquare.net/announcement/1076781",
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://m.korea.kr/news/policyNewsView.do?newsId=148971047",
-    "https://www.etoday.co.kr/news/view/2656183"
+    "https://www.etoday.co.kr/news/view/2656183",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://docshunt.ai/guides/startup-integrated-notice"
    ]
   },
   {
@@ -217,16 +235,16 @@
    "operator": "미정(청창사 인프라 활용, 전국 19곳)",
    "target": "재도전 창업자(세부 요건 미공개)",
    "support": "입주형 재도전 지원(세부 미공개)",
-   "schedule": "2027 신설 예정",
-   "status2026": "2027 신설 — 중기부 재기지원 예산 1,398억 확정(재도전성공학교·재도전 응원 프로젝트 포함, 사업별 배분 미확인)",
+   "schedule": "2027 신설, 4월 공고 예정(통합공고 기준 민간 정리)",
+   "status2026": "2027 신설 — 595억(창업 통합공고 12/24). 재도전응원프로젝트 334억도 함께 신설",
    "url": "https://www.mss.go.kr",
-   "source": "https://www.etoday.co.kr/news/view/2656183",
-   "verified_at": "2026-12-07",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "재도전",
     "2027신설"
    ],
-   "note": "세부 자격·지원금은 미발표(null). 2026 재기지원 150억 → 2027 1,398억(이투데이·서플 12/3). 정부안 595억 중 국회 확정액은 미공개.",
+   "note": "실패 원인 분석·비즈니스 모델 재설계·시장 검증 지원(머니투데이 12/23). 세부 자격·기업당 지원금은 미발표(null). 2026 재기지원 150억 → 2027 1,398억(성공학교 595·성공패키지 469·응원프로젝트 334).",
    "sources": [
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://ibtomato.com/ExternalView.aspx?no=19765&type=1",
@@ -234,7 +252,10 @@
     "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
     "https://supple.kr/news/cmwvopseiuxiqkwp8ewa8yle3",
     "https://www.etoday.co.kr/news/view/2656183",
-    "https://supple.kr/news/cmx76qg74wj6dqv7iisu89tgu"
+    "https://supple.kr/news/cmx76qg74wj6dqv7iisu89tgu",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://www.fnnews.com/news/202612231345592654",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
@@ -245,21 +266,24 @@
    "operator": "창업진흥원·선정 대학",
    "target": "예비·초기·도약 창업자(지역기반형/대학발형 중 택1)",
    "support": "예비 기준 평균 5,000~7,000만원, 최대 1~1.5억원",
-   "schedule": "2026(예비): 3/23 마감, 757개사 내외. 2027 예산 883→1,083억(정부안, 사업별 확정액 미공개). 2027 신규 주관기관 모집 공고 12/2~12/23(기업마당)",
-   "status2026": "2026년 공고 마감 / 2027 신규 주관기관 모집(12/2~12/23) → 창업기업 모집 통상 2~3월",
+   "schedule": "2026(예비): 3/23 마감, 757개사 내외. 2027 예산 1,082억(창업 통합공고 12/24). 2027 신규 주관기관 모집 12/2~12/23 마감 → 창업기업 모집 2월 예정",
+   "status2026": "2026년 공고 마감 / 2027 1,082억(통합공고), 주관기관 모집 마감(12/23) → 창업기업 모집 2월 예정",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
-   "verified_at": "2026-12-21",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "대학",
     "지역창업"
    ],
-   "note": "초기·도약 단계 지원 한도는 미확인. 2027 신규 주관기관 선정 규모(대학 수)·대학당 지원액은 공고문 미확인.",
+   "note": "초기·도약 단계 지원 한도는 미확인. 2027 신규 주관기관 선정 규모(대학 수)·대학당 지원액은 공고문 미확인. 파이낸셜뉴스 기사의 '182억' 표기는 머니투데이·한국사회복지저널의 1,082억과 달라 오기로 판단.",
    "sources": [
     "https://www.nextunicorn.kr/insight/fc1f2d5270432869",
     "https://www.news1.kr/industry/sb-founded/6274912",
     "https://www.heraldk.com/article/2025121813000257852",
-    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233"
+    "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128233",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=291991",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
@@ -271,20 +295,22 @@
    "target": "업력 7년 이내(신산업 10년 이내) 창업기업",
    "support": "사업화자금 최대 2억원 + 글로벌 기업(오픈AI·HP 등) 전문 서비스",
    "schedule": "2026: 1~2월 공고",
-   "status2026": "2026년 공고 마감 / 2027 공고 예정(통상 1~2월) — 자동차·조선 분야로 확대(통합공고 보도)",
+   "status2026": "2026년 공고 마감 / 2027 600억(창업 통합공고 12/24 '글로벌 기업 협업') → 2월 공고 예정 — 자동차·조선 분야로 확대",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.segye.com/newsView/20261210507342",
-   "verified_at": "2026-12-14",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "글로벌",
     "오픈이노베이션"
    ],
-   "note": "2026 예산 600억(통합공고). 2027: 자동차·조선 분야 확대, 협력 글로벌 기업에 르노·핀칸티에리 추가, 협력사 17개 → 2030년까지 30개(12/10 수출지원 통합공고 보도). 2027 예산·한도는 미확인.",
+   "note": "2026 예산 600억(통합공고). 2027: 자동차·조선 분야 확대, 협력 글로벌 기업에 르노·핀칸티에리 추가, 협력사 17개 → 2030년까지 30개(12/10 수출지원 통합공고 보도). 2027 예산·한도는 미확인. 2027 예산 600억은 12/24 창업 통합공고 보도로 확인(한도는 미확인).",
    "sources": [
     "https://grant-documents.thevc.kr/285117_2026%EB%85%84%EB%8F%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EC%88%98%EC%B6%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9%EA%B3%B5%EA%B3%A0(251210)-%EC%B5%9C%EC%A2%85.pdf",
     "https://www.venturesquare.net/?p=1019036",
     "https://www.segye.com/newsView/20261210507342",
-    "https://supple.kr/news/cmxh8ltxmblhxgl1g2fmtaz1t"
+    "https://supple.kr/news/cmxh8ltxmblhxgl1g2fmtaz1t",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
@@ -342,11 +368,11 @@
    "operator": "창업진흥원",
    "target": "AI·바이오·반도체 등 딥테크 분야 선별 기업",
    "support": "사업화자금+민간투자 연계, 이노웨이브 협업자금 연합별 최대 1억원(50개 연합)",
-   "schedule": "2026 예산 1,456억 / 2027 정부안 1,563억",
-   "status2026": "2026년 진행 / 2027 기술사업화 주관기관 모집(12/4~12/23)·민간검증 트랙 대·중견기업 추천공고(12/16~12/29) 진행 중 → 참여기업 공고는 미발표",
+   "schedule": "2026 예산 1,456억 / 2027 1,563억(창업 통합공고 12/24), 참여기업 공고 1월 예정",
+   "status2026": "2026년 진행 / 2027 1,563억(통합공고 반영). 주관기관 모집 마감(12/23)·민간검증 대·중견기업 추천(~12/29) → 참여기업 공고 1월 예정",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
-   "verified_at": "2026-12-21",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "딥테크",
     "글로벌"
@@ -357,7 +383,9 @@
     "https://m.korea.kr/news/policyNewsView.do?newsId=148971047",
     "https://www.heraldk.com/article/2026042715000055042",
     "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
-    "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000"
+    "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://docshunt.ai/guides/startup-integrated-notice"
    ]
   },
   {
@@ -367,45 +395,51 @@
    "agency": "과학기술정보통신부",
    "operator": "과기정통부 산하 전담기관(미확인)",
    "target": "공공(대학·출연연) 기술 기반 창업팀",
-   "support": "예산 326억원(2026, 과기부 대표 창업사업)",
-   "schedule": "2026 통합공고 포함",
-   "status2026": "2026년 진행",
+   "support": "2027 예산 435억원(과기정통부, 창업 통합공고). 2026 326억원",
+   "schedule": "2027 창업 통합공고(12/24) 포함, 세부 공고는 과기정통부·전담기관 순차 게시",
+   "status2026": "2026년 진행 / 2027 435억으로 확대",
    "url": "https://www.k-startup.go.kr",
-   "source": "https://www.venturesquare.net/1020914",
-   "verified_at": "2026-11-12",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "공공기술",
     "실험실창업"
    ],
-   "note": "세부 지원한도·일정 미확인(null).",
+   "note": "세부 지원한도·일정 미확인(null). 과기정통부는 같은 통합공고에 '딥사이언스 창업 활성화' 191억도 편성.",
    "sources": [
-    "https://www.venturesquare.net/1020914"
+    "https://www.venturesquare.net/1020914",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://www.fnnews.com/news/202612231345592654"
    ]
   },
   {
    "id": "regional_startup_package",
    "category": "startup",
-   "name": "지역창업패키지(2027 신설)",
+   "name": "창업도시 조성 프로젝트(지역창업패키지)",
    "agency": "중소벤처기업부",
    "operator": "미정",
    "target": "비수도권 창업기업(세부 미공개)",
    "support": "기업당 최대 5억원 사업화자금 + 지역정착 비용",
-   "schedule": "2027 신설 예정",
-   "status2026": "2027 신설 — 1,700억 편성(12/3 중기부 확정예산 발표 보도)",
+   "schedule": "2027 1,700억(통합공고상 신규 공고예산 1,225억, 민간 정리), 2월 공고 예정",
+   "status2026": "2026 추경으로 시작 / 2027 '창업도시 조성 프로젝트' 1,700억(창업 통합공고 12/24) → 2월 공고 예정",
    "url": "https://www.mss.go.kr",
-   "source": "https://www.venturesquare.net/1133922",
-   "verified_at": "2026-12-21",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "지역",
     "2027신설"
    ],
-   "note": "창업 도시 소재 기업과 해당 지역으로 이전하려는 기업에 사업화·정착 지원(벤처스퀘어 12/3). 기업당 최대 5억원은 정부안 단계 보도 기준. 공고 일정 미발표.",
+   "note": "통합공고 보도는 '창업도시 조성 프로젝트'(창업도시 소재·이전 기업 사업화 지원)로 표기, 기존 '지역창업패키지' 1,700억과 같은 사업으로 정리됨(민간 정리글 기준). 2026 추경 511억·창업도시 4→10곳 확대는 민간 정리글 기준. 기업당 최대 5억원은 정부안 단계 보도로 공고 확인 필요.",
    "sources": [
     "https://www.news1.kr/industry/sb-founded/6274912",
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://m.korea.kr/news/policyNewsView.do?newsId=148971047",
     "https://www.fnnews.com/news/202612030102531700",
-    "https://www.venturesquare.net/1133922"
+    "https://www.venturesquare.net/1133922",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://docshunt.ai/guides/startup-integrated-notice",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://www.fnnews.com/news/202612231345592654"
    ]
   },
   {
@@ -420,17 +454,18 @@
    "status2026": "2027 신설 — 166억 신규 편성(12/3 중기부 확정예산 발표 보도)",
    "url": "https://www.mss.go.kr",
    "source": "https://www.venturesquare.net/1133922",
-   "verified_at": "2026-12-21",
+   "verified_at": "2026-12-28",
    "tags": [
     "중장년",
     "2027신설"
    ],
-   "note": "지원 내용 미발표(null).",
+   "note": "지원 내용 미발표(null). 12/24 창업 통합공고 보도의 주요 사업 목록에서는 확인되지 않음(미확인).",
    "sources": [
     "https://m.korea.kr/news/policyNewsView.do?newsId=148971047",
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://www.fnnews.com/news/202612030102531700",
-    "https://www.venturesquare.net/1133922"
+    "https://www.venturesquare.net/1133922",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993"
    ]
   },
   {
@@ -486,18 +521,21 @@
    "target": "TIPS 운영사 투자·추천 창업기업",
    "support": "일반 최대 8억원(2년), 딥테크 최대 15억원(3년), 75% 이내",
    "schedule": "상반기 1월·하반기(세부 공고)",
-   "status2026": "2026년 진행 / 2027 TIPS형 R&D 1조 3,435억(정부안)",
+   "status2026": "2026년 진행 / 2027 팁스 R&D 6,699억(창업 통합공고 12/24), 1월 공고 예정",
    "url": "https://www.smtech.go.kr",
-   "source": "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf",
-   "verified_at": "2026-11-12",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+   "verified_at": "2026-12-28",
    "tags": [
     "R&D",
     "TIPS"
    ],
-   "note": "",
+   "note": "창업 통합공고 기준 팁스 R&D 사업예산 6,699억 중 신규 공고예산 1,390.6억(민간 정리). 정부안 'TIPS형 R&D 1조 3,435억'은 스케일업 팁스 등을 포함한 범위로 보임(미확인). 2027 R&D 졸업제 개편(우수 과제는 횟수 산정 제외).",
    "sources": [
     "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf",
-    "https://www.news1.kr/industry/sb-founded/6274912"
+    "https://www.news1.kr/industry/sb-founded/6274912",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://docshunt.ai/guides/startup-integrated-notice",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033793"
    ]
   },
   {
@@ -581,18 +619,20 @@
    "target": "기술혁신 역량 보유 중소기업",
    "support": "수출지향형 10억(2년,65%), 유망기술 5억(2년,75%), 국가전략기술 10~100억, 글로벌협력형 15~25억",
    "schedule": "상반기 1월·하반기 3~6월(트랙별)",
-   "status2026": "2026년 진행 / 2027 공고 예정(통상 1월)",
+   "status2026": "2026년 진행 / 2027 R&D 통합공고(12/22) 시행 — 상반기 신규과제 공고 12월 말부터 순차, 협약 4월까지",
    "url": "https://www.smtech.go.kr",
-   "source": "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf",
-   "verified_at": "2026-11-12",
+   "source": "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+   "verified_at": "2026-12-28",
    "tags": [
     "R&D",
     "수출",
     "전략기술"
    ],
-   "note": "2026 예산 4,942억(신규 1,012억).",
+   "note": "2026 예산 4,942억(신규 1,012억). 2027 중기부 R&D 2조 5,644억(+16.8%, 신규 5,280억), 기업 단독형·개방협력형·투자연계형 3개 사업 2조 1,600억. 비수도권 지원단가 상향, 신안보·바이오·피지컬 AI 전용 트랙, 정부 지분투자형 R&D 도입. 사업별 신규 예산은 개별 공고 확인.",
    "sources": [
-    "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf"
+    "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+    "https://biz.heraldcorp.com/article/10976622"
    ]
   },
   {
@@ -693,19 +733,21 @@
    "target": "기업·대학·연구기관(분야별)",
    "support": "2026 총 5.5조(신규 1.4조): 첨단·주력 1.83조, 산업AI(M.AX) 1.05조, 소부장 1.49조 등",
    "schedule": "신규과제 1월 공고·4월 협약(전년 12/23 통합 시행계획 공고)",
-   "status2026": "2026년 진행 / 2027 시행계획 12월 공고 예상",
+   "status2026": "2026년 진행 / 2027 5.9조(+7%, 신규 1.3조) R&D 통합공고 12/22 시행 → 신규과제 1월 공고·4월 협약",
    "url": "https://www.iris.go.kr",
-   "source": "https://www.heraldk.com/article/2025122119050059112",
-   "verified_at": "2026-11-12",
+   "source": "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+   "verified_at": "2026-12-28",
    "tags": [
     "R&D",
     "소부장",
     "산업AI"
    ],
-   "note": "",
+   "note": "2027: 첨단·주력 초격차 2조 4,527억, 제조 AI 전환(M.AX)·메가프로젝트 1조 6,866억, 소부장 공급망 1조 6,171억, 5극3특 성장엔진 2,967억, 혁신생태계 1조 2,358억. 연구개발계획서 분량 최대 100쪽 권고.",
    "sources": [
     "https://www.heraldk.com/article/2025122119050059112",
-    "https://www.motir.go.kr/kor/article/ATCL2826a2625/70718/view"
+    "https://www.motir.go.kr/kor/article/ATCL2826a2625/70718/view",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+    "https://biz.heraldcorp.com/article/10976622"
    ]
   },
   {
@@ -806,18 +848,21 @@
    "operator": "중소벤처기업진흥공단",
    "target": "업력 7년 미만 창업기업",
    "support": "2026 공급 1조 6,058억원(직접·대리대출)",
-   "schedule": "연초(1/5~) 접수 후 월별 접수, 예산 소진 시 마감",
+   "schedule": "2027: 1/4부터 권역별 접수(서울·비수도권 1/4~5, 경기·인천 1/6~7), 이후 매월 초, 예산 소진 시 마감",
    "status2026": "상시(월별 접수)",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://www.heraldk.com/article/2025122121000759164",
-   "verified_at": "2026-11-12",
+   "source": "https://viva100.com/article/20261222500127",
+   "verified_at": "2026-12-28",
    "tags": [
     "융자",
     "창업"
    ],
-   "note": "2027 창업기업 융자 1조 6,898억(정부안). 개별 금리·한도는 공고 확인.",
+   "note": "2027 정책자금 융자계획(중기부 공고 제2026-686호, 12/22): 창업기업지원자금 1조 6,898억(+3,840억). 청년전용창업자금 2,000→4,000억, 시설자금 최대 10억 추가. 14개 세부자금을 10개로 통합·명칭 변경(이 자금의 2027 명칭은 공고문 확인). 개별 금리·한도는 공고 확인.",
    "sources": [
-    "https://www.heraldk.com/article/2025122121000759164"
+    "https://www.heraldk.com/article/2025122121000759164",
+    "https://viva100.com/article/20261222500127",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=291867",
+    "https://vster.kr/programs/78653"
    ]
   },
   {
@@ -831,16 +876,18 @@
    "schedule": "매월 접수(예산 소진 시 마감)",
    "status2026": "상시(월별 접수)",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://grant-documents.thevc.kr/285117_2026%EB%85%84%EB%8F%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EC%88%98%EC%B6%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9%EA%B3%B5%EA%B3%A0(251210)-%EC%B5%9C%EC%A2%85.pdf",
-   "verified_at": "2026-11-12",
+   "source": "https://viva100.com/article/20261222500127",
+   "verified_at": "2026-12-28",
    "tags": [
     "융자",
     "수출"
    ],
-   "note": "신성장기반자금과 합산 1.7조(2026).",
+   "note": "신성장기반자금과 합산 1.7조(2026). 2027 정책자금 융자계획(중기부 공고 제2026-686호, 12/22): 성장기업지원자금 2조 4,898억(직접융자 1조 4,898억 + 이차보전 1조). 세부자금 14→10개 통합으로 2027 명칭·배정은 공고문 확인 필요(미확인). 신성장 혁신기업 프로그램 1,000억 신설, 수출소비재론 200억 신설.",
    "sources": [
     "https://grant-documents.thevc.kr/285117_2026%EB%85%84%EB%8F%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EC%88%98%EC%B6%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9%EA%B3%B5%EA%B3%A0(251210)-%EC%B5%9C%EC%A2%85.pdf",
-    "https://www.heraldk.com/article/2025122121000759164"
+    "https://www.heraldk.com/article/2025122121000759164",
+    "https://viva100.com/article/20261222500127",
+    "https://vster.kr/programs/78653"
    ]
   },
   {
@@ -854,15 +901,17 @@
    "schedule": "매월 접수",
    "status2026": "상시(월별 접수)",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://www.heraldk.com/article/2025122121000759164",
-   "verified_at": "2026-11-12",
+   "source": "https://viva100.com/article/20261222500127",
+   "verified_at": "2026-12-28",
    "tags": [
     "융자",
     "시설자금"
    ],
-   "note": "",
+   "note": "2027 정책자금 융자계획(중기부 공고 제2026-686호, 12/22): 성장기업지원자금 2조 4,898억(직접융자 1조 4,898억 + 이차보전 1조). 세부자금 14→10개 통합으로 2027 명칭·배정은 공고문 확인 필요(미확인). 신성장 혁신기업 프로그램 1,000억 신설, 수출소비재론 200억 신설.",
    "sources": [
-    "https://www.heraldk.com/article/2025122121000759164"
+    "https://www.heraldk.com/article/2025122121000759164",
+    "https://viva100.com/article/20261222500127",
+    "https://vster.kr/programs/78653"
    ]
   },
   {
@@ -876,15 +925,17 @@
    "schedule": "매월 접수",
    "status2026": "상시",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://www.heraldk.com/article/2025122121000759164",
-   "verified_at": "2026-11-12",
+   "source": "https://viva100.com/article/20261222500127",
+   "verified_at": "2026-12-28",
    "tags": [
     "융자",
     "재도전"
    ],
-   "note": "2027 사업전환·구조개선융자 6,200억(정부안).",
+   "note": "2027 정책자금 융자계획(중기부 공고 제2026-686호, 12/22): 재도약지원자금 6,900억. 사업전환 범위를 분사·합작법인·M&A로 확대, AI로 위기징후 기업 발굴해 구조개선·사업전환 융자 연계.",
    "sources": [
-    "https://www.heraldk.com/article/2025122121000759164"
+    "https://www.heraldk.com/article/2025122121000759164",
+    "https://viva100.com/article/20261222500127",
+    "https://vster.kr/programs/78653"
    ]
   },
   {
@@ -898,15 +949,17 @@
    "schedule": "수시",
    "status2026": "상시(예산 내)",
    "url": "https://www.kosmes.or.kr",
-   "source": "https://www.heraldk.com/article/2025122121000759164",
-   "verified_at": "2026-11-12",
+   "source": "https://viva100.com/article/20261222500127",
+   "verified_at": "2026-12-28",
    "tags": [
     "융자",
     "위기대응"
    ],
-   "note": "",
+   "note": "2027 정책자금 융자계획(중기부 공고 제2026-686호, 12/22): 긴급경영안정·공급망지원자금 3,810억. 긴급경영안정 융자 금리 0.5%p 인하, 기존 대출 잔액 보유 기업 1년간 0.5%p 감면. 안전설비 우대대출 500억 신설.",
    "sources": [
-    "https://www.heraldk.com/article/2025122121000759164"
+    "https://www.heraldk.com/article/2025122121000759164",
+    "https://viva100.com/article/20261222500127",
+    "https://vster.kr/programs/78653"
    ]
   },
   {
@@ -2333,11 +2386,12 @@
   {
    "month": "1월",
    "items": [
-    "중진공 정책자금 접수 개시(2026: 1/5~)",
-    "중기부 R&D 상반기 신규과제 공고(디딤돌·Collabo·기술혁신 등), 산업부 신규과제 공고",
-    "딥테크 특화 패키지(1/6~27), 초기·도약 패키지·청년창업사관학교 공고(1월 말)",
+    "중진공 정책자금 접수 개시(2027: 서울·비수도권 1/4~5, 경기·인천 1/6~7)",
+    "중기부 R&D 상반기 신규과제 공고(2027: 12월 말부터 순차, 디딤돌·Collabo·기술혁신 등), 산업부 신규과제 공고(1월)",
+    "2027 초기·도약 패키지·재도전성공패키지·초격차·팁스 공고(1월 예정, 창업 통합공고 기준)",
+    "딥테크 특화 패키지(2026: 1/6~27, 2027 일정 미확인)",
     "IITP ICT R&D 1차 공고(1/2~2/10)",
-    "해외지사화(1/5)·해외규격인증 1차·전자상거래 수출·글로벌 기업 협업(1~2월)",
+    "해외지사화(2026: 1/5)·해외규격인증 1차·전자상거래 수출(1~2월), 글로벌 기업 협업(2027: 2월 예정)",
     "고용장려금 연중 신청 시작(1/1)"
    ],
    "basis": [
@@ -2350,12 +2404,16 @@
     "https://www.ebn.co.kr/news/articleView.html?idxno=1695102",
     "https://www.motir.go.kr/kor/article/ATCL2826a2625/70740/view",
     "https://grant-documents.thevc.kr/285117_2026%EB%85%84%EB%8F%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EC%88%98%EC%B6%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9%EA%B3%B5%EA%B3%A0(251210)-%EC%B5%9C%EC%A2%85.pdf",
-    "https://grant-documents.thevc.kr/286163_2026%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%B0%BD%EC%B6%9C%EC%9E%A5%EB%A0%A4%EA%B8%88+%EB%B0%8F+%EA%B3%A0%EC%9A%A9%EC%95%88%EC%A0%95%EC%9E%A5%EB%A0%A4%EA%B8%88+%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf"
+    "https://grant-documents.thevc.kr/286163_2026%EB%85%84+%EA%B3%A0%EC%9A%A9%EC%B0%BD%EC%B6%9C%EC%9E%A5%EB%A0%A4%EA%B8%88+%EB%B0%8F+%EA%B3%A0%EC%9A%A9%EC%95%88%EC%A0%95%EC%9E%A5%EB%A0%A4%EA%B8%88+%EC%82%AC%EC%97%85+%EA%B3%B5%EA%B3%A0%EB%AC%B8.pdf",
+    "https://viva100.com/article/20261222500127",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033793"
    ]
   },
   {
    "month": "2월",
    "items": [
+    "2027 창업중심대학·창업도시·글로벌 기업 협업 공고(2월 예정), 모두의 창업 1차(2~3월 예정)",
     "초기·도약 패키지 및 청년창업사관학교 접수 마감(2026: 2/13)",
     "데이터바우처 수요기업 공고(2026: 2/27~3/31)",
     "혁신바우처 지역성장 2차(2/27~3/13)",
@@ -2366,12 +2424,14 @@
     "https://www.etoday.co.kr/news/view/2551669",
     "https://www.venturesquare.net/announcement/1042906",
     "https://www.venturesquare.net/1041395/",
-    "https://tossplace.com/story/2026support"
+    "https://tossplace.com/story/2026support",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
    "month": "3월",
    "items": [
+    "2027 청년창업사관학교 공고(3월 예정, 통합공고 기준)",
     "예비창업패키지(3/24)·창업중심대학(3/23) 마감",
     "범부처 AX 통합공고(3/12 발표·3/19 시행), AX 스프린트 착수",
     "프리팁스(3/19~4/20), 스마트상점 1차, 글로벌 액셀러레이팅",
@@ -2383,12 +2443,14 @@
     "https://www.etoday.co.kr/news/view/2566342",
     "https://www.venturesquare.net/announcement/1060552",
     "https://tossplace.com/story/2026support",
-    "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf"
+    "https://grant-documents.thevc.kr/285650_(%EC%A4%91%EA%B8%B0%EB%B6%80)_2026%EB%85%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C_%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9_%EA%B3%B5%EA%B3%A0.pdf",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
    "month": "4월",
    "items": [
+    "2027 재도전성공학교·재도전응원프로젝트 공고(4월 예정)",
     "재도전성공패키지 추경 공고(4/17~5/7)",
     "AI 통합 바우처(클라우드) 수요기업 모집(4/21 마감)",
     "수출바우처 2차(4월 예정)",
@@ -2398,7 +2460,8 @@
     "https://www.venturesquare.net/announcement/1076781",
     "https://www.venturesquare.net/1075477/",
     "https://grant-documents.thevc.kr/285117_2026%EB%85%84%EB%8F%84_%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85_%EC%88%98%EC%B6%9C%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85_%ED%86%B5%ED%95%A9%EA%B3%B5%EA%B3%A0(251210)-%EC%B5%9C%EC%A2%85.pdf",
-    "https://www.heraldk.com/article/2025122119050059112"
+    "https://www.heraldk.com/article/2025122119050059112",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/"
    ]
   },
   {
@@ -2514,8 +2577,10 @@
     "2027 스마트공장 구축지원사업 접수(12/7~'27.1/6, 스마트공장 사업관리시스템)",
     "2027 신성장 분야 혁신기업 육성사업 300곳 모집(12/7 공고, ~12/30 접수: 신안보·K소비재 각 100, 제약바이오·기후테크 각 50)",
     "2027 중소기업 수출지원사업 통합공고 발표(12/10, 8,053억·전년 대비 +1,114억) — 수출바우처 3,137억(수출기반바우처·수출성장패키지로 개편), 수출성장패키지 모집 12월 개시, 1차 접수 기간은 개별 공고 확인",
-    "창업지원사업 통합공고(전년 12/19, 제2025-648호) — 2027분 12/21 현재 미발표",
-    "중기부·산업부 R&D 통합공고(전년 12/23)·정책자금 융자계획(전년 12/21~22) — 2027분 12/21 현재 미발표",
+    "2027 창업지원사업 통합공고(12/24, 중기부 공고 제2026-693호): 4조 6,943억·521개 사업·112개 기관 — 모두의 창업 4,411억, 창업도시 1,700억, 초격차 1,563억, 창업중심대학 1,082억, 재도전성공학교 595억(신설)",
+    "2027 중기부·산업부 R&D 통합공고(12/22, 8.46조: 중기부 2조 5,644억·산업부 5.9조)",
+    "2027 중소기업 정책자금 융자계획(12/22, 공고 제2026-686호, 5조 2,506억) — 접수 1/4~",
+    "과기정통부 2027 과학기술 R&D 종합시행계획 발표(12/23)",
     "소상공인 지원사업 통합공고(전년 12/29)·고용장려금 공고(12/31)",
     "스마트공장 제조로봇 도입·자동화공정·클라우드 종합솔루션 공고(2027분 12월 예정)",
     "2027 사업 운영기관 모집: 창업중심대학 주관기관(~12/23), 초격차 기술사업화 주관기관(~12/23)·민간검증 대·중견기업 추천(~12/29), 글로벌 액셀러레이팅 주관기관(~12/28), 청년일자리도약장려금 운영기관(~12/23), 모두의 창업 멘토기관(12/17~'27.1/14)"
@@ -2545,7 +2610,12 @@
     "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180000",
     "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179887",
     "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128450",
-    "https://www.outsourcing.co.kr/news/articleView.html?idxno=204573"
+    "https://www.outsourcing.co.kr/news/articleView.html?idxno=204573",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=291991",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+    "https://viva100.com/article/20261222500127",
+    "https://news.mtn.co.kr/article/2026122315493918071"
    ]
   }
  ],
@@ -2570,11 +2640,13 @@
    ]
   },
   {
-   "text": "정부 R&D 39.4조원 확정(올해 35.5조 대비 +11%, 정부안 39.5조 보도치 대비 소폭 감소 추정): AI 4조, 10대 미래전략기술 13.7조, 지역 R&D 4.5조, 지분투자형 R&D 도입. 3대 메가프로젝트·기술사업화 세부 확정액은 미공개.",
+   "text": "정부 R&D 39.4조원 확정(올해 35.5조 대비 +11%, 정부안 39.5조 보도치 대비 소폭 감소 추정): AI 4조, 10대 미래전략기술 13.7조, 지역 R&D 4.5조, 지분투자형 R&D 도입. 3대 메가프로젝트·기술사업화 세부 확정액은 미공개. 12/22 중기부·산업부 R&D 통합공고 8.46조(중기부 2조 5,644억·신규 5,280억, 산업부 5.9조·신규 1.3조). 과기정통부 R&D 14.1조(12/23 종합시행계획, 논문·특허 건수 평가 폐지).",
    "source": "https://byline.network/2026/12/1203-6/",
    "sources": [
     "https://byline.network/2026/12/1203-6/",
-    "https://biz.sbs.co.kr/amp/article/20000332006"
+    "https://biz.sbs.co.kr/amp/article/20000332006",
+    "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+    "https://news.mtn.co.kr/article/2026122315493918071"
    ]
   },
   {
@@ -2609,26 +2681,34 @@
    ]
   },
   {
-   "text": "창업: '모두의 창업' 4,411억 확정(연 2회·2만명). 예비창업패키지 등 예비창업사업 일원화, 지역창업패키지(1,700억, 최대 5억은 정부안 보도)·경력창업(166억) 신설(12/3 중기부 확정예산 발표 보도), 창업중심대학 1,083억은 정부안 수치(사업별 확정액 미공개).",
-   "source": "https://www.news1.kr/industry/sb-founded/6274912",
+   "text": "창업: 2027 창업지원사업 통합공고(12/24, 공고 제2026-693호) 4조 6,943억(+35.5%, 2016년 이후 최대)·521개 사업·112개 기관(중앙 16·지방 96), 신규 모집예산 3조 7,544억. 모두의 창업 4,411억(연 2회·2만명, 예비창업패키지 대체), 창업도시 조성 1,700억, 초격차 1,563억, 창업중심대학 1,082억, 팁스 R&D 6,699억, 글로벌 기업 협업 600억, 공공기술 창업탐색 435억. 초기창업패키지 469억·창업도약패키지 585억으로 감액(민간 정리). 경력창업(166억)은 통합공고 보도에서 미확인.",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
    "sources": [
     "https://www.fnnews.com/news/202612030102531700",
     "https://www.news1.kr/industry/sb-founded/6274912",
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
     "https://brunch.co.kr/@spark612/94",
-    "https://www.venturesquare.net/1133922"
+    "https://www.venturesquare.net/1133922",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=291991",
+    "https://www.fnnews.com/news/202612231345592654",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://docshunt.ai/guides/startup-integrated-notice"
    ]
   },
   {
-   "text": "청년창업사관학교: 정부안 0원 → 국회 확정 예산에서 300억으로 복원(뉴스토마토 12/3, 중진공 목표 500억은 미반영으로 보임). 재도전성공학교·재도전 응원 프로젝트 등 중기부 재기지원 150억→1,398억 확정. 재도전성공패키지는 정부안 기준 320곳·최대 1.5억으로 확대.",
-   "source": "https://www.beloud.com/news/150524923",
+   "text": "청년창업사관학교: 정부안 0원 → 국회에서 300억 복원, 12/24 창업 통합공고에도 300억(2026 1,025억 대비 -71%)·3월 공고 예정으로 반영(민간 정리). 재기지원 1,398억 확정 = 재도전성공학교 595억(신설)·재도전성공패키지 469억·재도전응원프로젝트 334억(신설), 재창업 융자 1,200억 별도.",
+   "source": "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
    "sources": [
     "https://www.beloud.com/news/150524923",
     "https://www.etoday.co.kr/news/view/2656183",
     "https://ibtomato.com/ExternalView.aspx?no=19765&type=1",
     "https://www.venturesquare.net/1117981/",
     "https://supple.kr/news/cmti32g4v007n10keyyfqzyr8",
-    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344"
+    "https://www.edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01597366645648344",
+    "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+    "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+    "https://docshunt.ai/guides/startup-integrated-notice"
    ]
   },
   {
@@ -2651,14 +2731,17 @@
    ]
   },
   {
-   "text": "정책금융: 중기 정책자금 4개 분야(창업·성장·재도전·경영안정)로 단순화(정부안). 국회에서 중소기업·소상공인 융자 3.8조 추가, 소상공인 융자 공급 4조 5,500억(신용취약자금 등 +3,000억), 지역신보 재보증 출연 3,429억(+714억) 확정, 취약 차주 정책자금 금리 0.5~1%p 인하.",
-   "source": "https://www.fnnews.com/news/202612030102531700",
+   "text": "정책금융: 2027 중소기업 정책자금 융자계획(12/22, 공고 제2026-686호) 5조 2,506억(+18.5%) = 직접융자 4조 2,506억 + 이차보전 1조. 창업 1조 6,898억·성장 1조 4,898억(+이차보전 1조)·재도약 6,900억·긴급경영안정·공급망 3,810억, 세부자금 14→10개 통합, 비수도권 2.65조 이상, 청년전용창업 4,000억, 혁신기업 프로그램 1,000억 신설, 접수 1/4~. 국회에서 중소기업·소상공인 융자 3.8조 추가, 소상공인 융자 공급 4조 5,500억, 지역신보 재보증 출연 3,429억 확정.",
+   "source": "https://viva100.com/article/20261222500127",
    "sources": [
     "https://www.fnnews.com/news/202612030102531700",
     "https://korea.kr/news/policyNewsView.do?newsId=148977090",
     "https://www.news1.kr/industry/sb-founded/6274912",
     "https://m.etnews.com/20260901000300",
-    "https://m.korea.kr/news/policyNewsView.do?newsId=148971047"
+    "https://m.korea.kr/news/policyNewsView.do?newsId=148971047",
+    "https://viva100.com/article/20261222500127",
+    "https://eiec.kdi.re.kr/policy/materialView.do?num=291867",
+    "https://vster.kr/programs/78653"
    ]
   },
   {
@@ -2911,6 +2994,19 @@
   "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004086",
   "https://www.unicornfactory.co.kr/article/2026120711051417279",
   "https://view.asiae.co.kr/article/2026120710521983206",
-  "https://news.mtn.co.kr/article/2026120713220695016"
+  "https://news.mtn.co.kr/article/2026120713220695016",
+  "https://www.mt.co.kr/future/2026/12/23/2026122310254576993",
+  "https://eiec.kdi.re.kr/policy/materialView.do?num=291991",
+  "https://www.fnnews.com/news/202612231345592654",
+  "https://mobile.newsis.com/view/NISX20261223_0003920482",
+  "https://start.zuzu.network/resource/blog/startup-support-integrated-notice-2027/",
+  "https://docshunt.ai/guides/startup-integrated-notice",
+  "https://www.swp.io.kr/guide/tonghap-gonggo-2027.html",
+  "https://www.m-i.kr/news/articleView.html?idxno=2033793",
+  "https://biz.heraldcorp.com/article/10976622",
+  "https://viva100.com/article/20261222500127",
+  "https://eiec.kdi.re.kr/policy/materialView.do?num=291867",
+  "https://vster.kr/programs/78653",
+  "https://news.mtn.co.kr/article/2026122315493918071"
  ]
 }
